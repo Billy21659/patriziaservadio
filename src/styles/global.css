@@ -1,0 +1,136 @@
+@import '@fontsource-variable/fraunces';
+@import '@fontsource-variable/inter';
+
+:root {
+  --carta: #faf6f0;
+  --carta-2: #f1e9df;
+  --inchiostro: #2a2420;
+  --grigio: #6b615a;
+  --accento: #8c4a5a;
+  --accento-chiaro: #f3e4e7;
+  --salvia: #6f8572;
+  --linea: #e3d8cc;
+  --serif: 'Fraunces Variable', Georgia, serif;
+  --sans: 'Inter Variable', system-ui, sans-serif;
+  --larghezza: 72rem;
+  --raggio: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--carta);
+  color: var(--inchiostro);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--accento);
+  text-underline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 450;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.6em;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+}
+h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+}
+h3 {
+  font-size: 1.3rem;
+}
+
+.contenitore {
+  width: min(100% - 2.5rem, var(--larghezza));
+  margin-inline: auto;
+}
+
+.stretto {
+  width: min(100% - 2.5rem, 44rem);
+  margin-inline: auto;
+}
+
+.sezione {
+  padding-block: clamp(3rem, 7vw, 5.5rem);
+}
+
+.occhiello {
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accento);
+  margin: 0 0 0.75rem;
+}
+
+.prosa > * + * {
+  margin-top: 1.1em;
+}
+.prosa p {
+  margin: 0;
+}
+.prosa h2 {
+  margin-top: 1.6em;
+}
+.prosa img {
+  border-radius: var(--raggio);
+}
+
+.bottone {
+  display: inline-block;
+  background: var(--accento);
+  color: #fff;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 550;
+  transition: background 0.2s;
+}
+.bottone:hover {
+  background: #73394a;
+}
+.bottone.secondario {
+  background: transparent;
+  color: var(--accento);
+  box-shadow: inset 0 0 0 1.5px var(--accento);
+}
+
+.griglia {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr));
+}
+
+.scheda {
+  background: #fff;
+  border: 1px solid var(--linea);
+  border-radius: var(--raggio);
+  overflow: hidden;
+}

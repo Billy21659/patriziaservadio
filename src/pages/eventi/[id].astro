@@ -1,0 +1,185 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { fineEvento, formattaData, periodoEvento } from '../../lib/eventi';
+import sito from '../../data/sito.json';
+
+export async function getStaticPaths() {
+  const eventi = await getCollection('eventi', (e) => !e.data.bozza);
+  return eventi.map((evento) => ({ params: { id: evento.id }, props: { evento } }));
+}
+
+const { evento } = Astro.props;
+const e = evento.data;
+const { Content } = await render(evento);
+const oggi = new Date();
+oggi.setHours(0, 0, 0, 0);
+const passato = fineEvento(evento) < oggi;
+const tel = (n: string) => n.replace(/\s/g, '');
+---
+
+<Base titolo={e.titolo} descrizione={e.sottotitolo} immagine={e.copertina?.src}>
+  <article class="sezione">
+    <header class="stretto">
+      <p class="occhiello">{passato ? 'Evento passato' : 'Evento'} · {periodoEvento(evento)}</p>
+      <h1>{e.titolo}</h1>
+      {e.sottotitolo && <p class="sotto">{e.sottotitolo}</p>}
+    </header>
+
+    {
+      e.copertina && (
+        <div class="contenitore">
+          <Image src={e.copertina} alt="" widths={[800, 1400]} sizes="(max-width: 72rem) 100vw, 72rem" class="copertina" loading="eager" />
+        </div>
+      )
+    }
+
+    <div class="stretto">
+      <dl class="info">
+        {
+          e.orario && (
+            <>
+              <dt>Quando</dt>
+              <dd>{e.orario}</dd>
+            </>
+          )
+        }
+        <dt>Dove</dt>
+        <dd>{e.online ? 'Online' : (e.luogo ?? sito.citta)}</dd>
+        {
+          e.prezzo && (
+            <>
+              <dt>Quanto costa</dt>
+              <dd>{e.prezzo}</dd>
+            </>
+          )
+        }
+      </dl>
+
+      <div class="prosa"><Content /></div>
+
+      {
+        e.incontri.length > 0 && (
+          <section class="incontri">
+            <h2>Gli incontri</h2>
+            <ol>
+              {e.incontri.map((i) => (
+                <li>
+                  <strong>{formattaData(i.data)}</strong>
+                  {i.titolo && <span>{i.titolo}</span>}
+                </li>
+              ))}
+            </ol>
+          </section>
+        )
+      }
+
+      {
+        !passato && (
+          <section class="iscrizione scheda">
+            <h2>Informazioni e iscrizioni</h2>
+            {e.linkIscrizione && (
+              <p>
+                <a class="bottone" href={e.linkIscrizione}>Iscriviti</a>
+              </p>
+            )}
+            <p>
+              <a href={`mailto:${sito.email}?subject=${encodeURIComponent(e.titolo)}`}>{sito.email}</a> ·{' '}
+              <a href={`tel:+39${tel(sito.telefono)}`}>{sito.telefono}</a>
+              {sito.whatsapp && (
+                <>
+                  {' '}· <a href={`https://wa.me/39${tel(sito.whatsapp)}`}>WhatsApp {sito.whatsapp}</a>
+                </>
+              )}
+            </p>
+          </section>
+        )
+      }
+    </div>
+
+    {
+      e.galleria.length > 0 && (
+        <section class="contenitore galleria">
+          <h2>Foto</h2>
+          <div class="foto">
+            {e.galleria.map((img) => (
+              <a href={img.src} target="_blank">
+                <Image src={img} alt="" widths={[400, 800]} sizes="(max-width: 40rem) 50vw, 24rem" />
+              </a>
+            ))}
+          </div>
+        </section>
+      )
+    }
+
+    <p class="stretto indietro"><a href="/eventi">← Tutti gli eventi</a></p>
+  </article>
+</Base>
+
+<style>
+  .sotto {
+    font-size: 1.2rem;
+    color: var(--grigio);
+  }
+  .copertina {
+    width: 100%;
+    max-height: 34rem;
+    object-fit: cover;
+    border-radius: var(--raggio);
+    margin-block: 2rem;
+  }
+  .info {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.4rem 1.5rem;
+    padding: 1.25rem 0;
+    margin: 0 0 2rem;
+    border-block: 1px solid var(--linea);
+  }
+  dt {
+    font-weight: 600;
+  }
+  dd {
+    margin: 0;
+  }
+  .incontri ol {
+    list-style: none;
+    padding: 0;
+    counter-reset: n;
+  }
+  .incontri li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1rem;
+    padding: 0.7rem 0;
+    border-bottom: 1px solid var(--linea);
+  }
+  .incontri strong {
+    min-width: 10rem;
+    color: var(--accento);
+  }
+  .incontri,
+  .iscrizione {
+    margin-top: 2.5rem;
+  }
+  .iscrizione {
+    padding: 1.75rem;
+  }
+  .galleria {
+    margin-top: 3rem;
+  }
+  .foto {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr));
+  }
+  .foto img {
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  .indietro {
+    margin-top: 3rem;
+  }
+</style>

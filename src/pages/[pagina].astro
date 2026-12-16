@@ -1,0 +1,107 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import sito from '../data/sito.json';
+
+export async function getStaticPaths() {
+  const pagine = await getCollection('pagine');
+  return pagine.map((pagina) => ({ params: { pagina: pagina.id }, props: { pagina } }));
+}
+
+const { pagina } = Astro.props;
+const p = pagina.data;
+const { Content } = await render(pagina);
+const isContatti = pagina.id === 'contatti';
+const tel = (n: string) => n.replace(/\s/g, '');
+---
+
+<Base titolo={p.titolo} descrizione={p.descrizione}>
+  <article class:list={['sezione', p.immagine ? 'contenitore con-foto' : 'stretto']}>
+    {
+      p.immagine && (
+        <Image
+          src={p.immagine}
+          alt={`${sito.nome} – ${p.titolo}`}
+          widths={[400, 700]}
+          sizes="(max-width: 56rem) 80vw, 24rem"
+          class="immagine"
+          loading="eager"
+        />
+      )
+    }
+    <div class="testo">
+    <h1>{p.titolo}</h1>
+    {p.sottotitolo && <p class="sotto">{p.sottotitolo}</p>}
+    <div class="prosa"><Content /></div>
+
+    {
+      isContatti && (
+        <div class="scheda contatti">
+          <p class="evidenza">{sito.primoColloquio}</p>
+          <p>
+            <a class="bottone" href={`mailto:${sito.email}`}>Scrivimi una email</a>
+          </p>
+          <p>
+            Telefono: <a href={`tel:+39${tel(sito.telefono)}`}>{sito.telefono}</a>
+            <br />
+            WhatsApp: <a href={`https://wa.me/39${tel(sito.whatsapp)}`}>{sito.whatsapp}</a>
+            <br />
+            {sito.orari}
+          </p>
+        </div>
+      )
+    }
+    </div>
+  </article>
+</Base>
+
+<style>
+  .sotto {
+    font-size: 1.2rem;
+    color: var(--grigio);
+  }
+  .con-foto {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 22rem;
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
+  }
+  .con-foto .testo {
+    grid-row: 1;
+    max-width: 44rem;
+  }
+  .immagine {
+    grid-column: 2;
+    grid-row: 1;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 200px 200px var(--raggio) var(--raggio);
+    position: sticky;
+    top: 6rem;
+  }
+  @media (max-width: 56rem) {
+    .con-foto {
+      grid-template-columns: 1fr;
+    }
+    .immagine {
+      grid-column: 1;
+      position: static;
+      max-width: 18rem;
+    }
+    .con-foto .testo {
+      grid-row: 2;
+    }
+  }
+  .contatti {
+    margin-top: 2.5rem;
+    padding: 1.75rem;
+  }
+  .evidenza {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    margin-top: 0;
+  }
+</style>

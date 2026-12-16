@@ -1,0 +1,23 @@
+{
+  "titolo": "Ritrovare il proprio filo, un passo alla volta",
+  "sottotitolo": "Counseling, comunicazione e mindfulness per persone e organizzazioni.",
+  "foto": "ritratto.jpg",
+  "intro": "Da oltre trent'anni mi occupo di comunicazione e relazioni. Come counselor accompagno chi attraversa un momento di cambiamento a ritrovare chiarezza, risorse e fiducia.",
+  "servizi": [
+    {
+      "titolo": "Counseling",
+      "testo": "Percorsi individuali e di gruppo per migliorare la qualità della vita e delle relazioni.",
+      "link": "/counseling"
+    },
+    {
+      "titolo": "Consulenze aziendali",
+      "testo": "Comunicazione, organizzazione ed eventi per team e aziende.",
+      "link": "/consulenze-aziendali"
+    },
+    {
+      "titolo": "Mindfulness",
+      "testo": "Pratiche di consapevolezza per stare nel presente con più calma.",
+      "link": "/mindfulness"
+    }
+  ]
+}

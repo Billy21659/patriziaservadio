@@ -1,0 +1,16 @@
+# Ricompila il sito ogni notte, così gli eventi conclusi passano
+# da "Prossimi eventi" all'archivio senza che nessuno debba intervenire.
+# Richiede il secret CF_DEPLOY_HOOK (Cloudflare Pages → Impostazioni → Deploy hooks).
+name: Rebuild notturno
+
+on:
+  schedule:
+    - cron: '17 1 * * *' # ogni notte (orario UTC)
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Avvia il deploy su Cloudflare Pages
+        run: curl -fsS -X POST "${{ secrets.CF_DEPLOY_HOOK }}"

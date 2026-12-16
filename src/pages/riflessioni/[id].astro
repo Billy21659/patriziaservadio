@@ -1,0 +1,36 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { formattaData } from '../../lib/eventi';
+
+export async function getStaticPaths() {
+  const articoli = await getCollection('riflessioni', (r) => !r.data.bozza);
+  return articoli.map((articolo) => ({ params: { id: articolo.id }, props: { articolo } }));
+}
+
+const { articolo } = Astro.props;
+const r = articolo.data;
+const { Content } = await render(articolo);
+---
+
+<Base titolo={r.titolo} descrizione={r.estratto} immagine={r.copertina?.src}>
+  <article class="sezione stretto">
+    <p class="occhiello">Riflessioni · {formattaData(r.data)}</p>
+    <h1>{r.titolo}</h1>
+    {r.copertina && <Image src={r.copertina} alt="" widths={[700, 1400]} sizes="44rem" class="copertina" loading="eager" />}
+    <div class="prosa"><Content /></div>
+    <p class="indietro"><a href="/riflessioni">← Tutte le riflessioni</a></p>
+  </article>
+</Base>
+
+<style>
+  .copertina {
+    border-radius: var(--raggio);
+    margin-block: 1.5rem 2rem;
+    width: 100%;
+  }
+  .indietro {
+    margin-top: 3rem;
+  }
+</style>

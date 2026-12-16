@@ -1,0 +1,80 @@
+---
+import sito from '../data/sito.json';
+const tel = (n: string) => n.replace(/\s/g, '');
+const social = Object.entries(sito.social).filter(([, url]) => url);
+---
+
+<footer class="piede">
+  <div class="contenitore colonne">
+    <div>
+      <p class="nome">{sito.nome}</p>
+      <p>{sito.qualifica}</p>
+      <p>{sito.citta}</p>
+    </div>
+    <div>
+      <p><a href={`mailto:${sito.email}`}>{sito.email}</a></p>
+      <p><a href={`tel:+39${tel(sito.telefono)}`}>Tel. {sito.telefono}</a></p>
+      {
+        sito.whatsapp && (
+          <p>
+            <a href={`https://wa.me/39${tel(sito.whatsapp)}`}>WhatsApp {sito.whatsapp}</a>
+          </p>
+        )
+      }
+      <p>{sito.orari}</p>
+    </div>
+    <div>
+      {
+        social.map(([nome, url]) => (
+          <p>
+            <a href={url} rel="me noopener" target="_blank">
+              {nome.charAt(0).toUpperCase() + nome.slice(1)}
+            </a>
+          </p>
+        ))
+      }
+      <p><a href="/privacy-policy">Privacy policy</a></p>
+    </div>
+  </div>
+  <div class="contenitore credito">
+    <span>© {new Date().getFullYear()} {sito.nome}</span>
+    <span>Sito realizzato da <a href="https://algoria.it/">Algoria</a></span>
+  </div>
+</footer>
+
+<style>
+  .piede {
+    background: var(--inchiostro);
+    color: #e8e0d8;
+    padding-block: 3.5rem 1.5rem;
+    margin-top: 4rem;
+    font-size: 0.95rem;
+  }
+  .piede a {
+    color: #fff;
+  }
+  .colonne {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  }
+  p {
+    margin: 0 0 0.35rem;
+  }
+  .nome {
+    font-family: var(--serif);
+    font-size: 1.4rem;
+    color: #fff;
+  }
+  .credito {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid #4a423c;
+    font-size: 0.82rem;
+    color: #b4aaa1;
+  }
+</style>

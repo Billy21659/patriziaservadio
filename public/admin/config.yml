@@ -1,0 +1,198 @@
+# Configurazione del pannello di gestione (Sveltia CMS)
+# Il pannello si apre su https://www.patriziaservadio.it/admin/
+
+backend:
+  name: github
+  repo: ALGORIA/Progetti        # <-- da sostituire con owner/nome del repo
+  branch: main
+  # URL del worker "sveltia-cms-auth" su Cloudflare (vedi README)
+  base_url: https://sveltia-cms-auth.ACCOUNT.workers.dev
+  commit_messages:
+    create: 'Nuovo {{collection}}: {{slug}}'
+    update: 'Modifica {{collection}}: {{slug}}'
+    delete: 'Eliminato {{collection}}: {{slug}}'
+    uploadMedia: 'Caricata immagine {{path}}'
+    deleteMedia: 'Eliminata immagine {{path}}'
+
+site_url: https://www.patriziaservadio.it
+display_url: https://www.patriziaservadio.it
+
+# Cartella predefinita per le immagini (le collection sotto la sovrascrivono)
+media_folder: /public/media
+public_folder: /media
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+  # ───────────────────────── EVENTI ─────────────────────────
+  - name: eventi
+    label: Eventi
+    label_singular: Evento
+    description: >-
+      Sul sito gli eventi si ordinano da soli in base alla data:
+      i prossimi in alto, quelli passati nell'archivio.
+    folder: src/content/eventi
+    path: '{{slug}}/index'
+    # le foto vengono salvate nella cartella dell'evento
+    media_folder: ''
+    public_folder: ''
+    create: true
+    slug: '{{titolo}}'
+    identifier_field: titolo
+    summary: '{{data | date("DD/MM/YYYY")}} – {{titolo}}'
+    sortable_fields:
+      fields: [data, titolo]
+      default:
+        field: data
+        direction: descending
+    preview_path: 'eventi/{{slug}}'
+    fields:
+      - { name: titolo, label: Titolo, widget: string }
+      - { name: sottotitolo, label: Sottotitolo, widget: string, required: false }
+      - name: data
+        label: Data (o data del primo incontro)
+        widget: datetime
+        time_format: false
+        format: YYYY-MM-DD
+      - name: dataFine
+        label: Data di fine (solo per corsi su più giorni)
+        widget: datetime
+        time_format: false
+        format: YYYY-MM-DD
+        required: false
+      - { name: orario, label: Orario, widget: string, required: false, hint: 'Es. "Il giovedì dalle 20.30 alle 23.00"' }
+      - { name: online, label: Evento online, widget: boolean, default: false }
+      - { name: luogo, label: Luogo, widget: string, required: false }
+      - name: incontri
+        label: Calendario degli incontri
+        label_singular: Incontro
+        widget: list
+        required: false
+        collapsed: true
+        summary: '{{fields.data | date("DD/MM/YYYY")}} – {{fields.titolo}}'
+        fields:
+          - { name: data, label: Data, widget: datetime, time_format: false, format: YYYY-MM-DD }
+          - { name: titolo, label: Titolo dell'incontro, widget: string, required: false }
+      - { name: prezzo, label: Costo, widget: string, required: false }
+      - { name: linkIscrizione, label: Link per l'iscrizione, widget: string, required: false, hint: 'Facoltativo: modulo Google, Eventbrite...' }
+      - { name: copertina, label: Foto di copertina, widget: image, required: false, choose_url: false }
+      - name: galleria
+        label: Galleria foto
+        widget: image
+        multiple: true
+        required: false
+        choose_url: false
+      - { name: inEvidenza, label: In evidenza, widget: boolean, default: false, required: false }
+      - { name: bozza, label: 'Bozza (non visibile sul sito)', widget: boolean, default: false, required: false }
+      - { name: body, label: Descrizione, widget: markdown }
+
+  # ───────────────────────── RIFLESSIONI ─────────────────────────
+  - name: riflessioni
+    label: Riflessioni
+    label_singular: Riflessione
+    folder: src/content/riflessioni
+    path: '{{slug}}/index'
+    media_folder: ''
+    public_folder: ''
+    create: true
+    slug: '{{titolo}}'
+    identifier_field: titolo
+    summary: '{{data | date("DD/MM/YYYY")}} – {{titolo}}'
+    sortable_fields:
+      fields: [data, titolo]
+      default:
+        field: data
+        direction: descending
+    preview_path: 'riflessioni/{{slug}}'
+    fields:
+      - { name: titolo, label: Titolo, widget: string }
+      - { name: data, label: Data, widget: datetime, time_format: false, format: YYYY-MM-DD }
+      - { name: estratto, label: 'Breve riassunto (anteprima)', widget: text, required: false }
+      - { name: copertina, label: Immagine, widget: image, required: false, choose_url: false }
+      - { name: bozza, label: 'Bozza (non visibile sul sito)', widget: boolean, default: false, required: false }
+      - { name: body, label: Testo, widget: markdown }
+
+  # ───────────────────────── TESTIMONIANZE ─────────────────────────
+  - name: testimonianze
+    label: Dicono di me
+    label_singular: Testimonianza
+    folder: src/content/testimonianze
+    create: true
+    slug: '{{nome}}'
+    identifier_field: nome
+    summary: '{{nome}} – {{ruolo}}'
+    sortable_fields:
+      fields: [ordine, nome]
+      default:
+        field: ordine
+        direction: ascending
+    fields:
+      - { name: nome, label: Nome, widget: string }
+      - { name: ruolo, label: 'Ruolo / azienda', widget: string, required: false }
+      - { name: ordine, label: 'Ordine (1 = per prima)', widget: number, value_type: int, default: 100 }
+      - { name: body, label: Testimonianza, widget: markdown }
+
+  # ───────────────────────── PAGINE ─────────────────────────
+  - name: pagine
+    label: Pagine
+    label_singular: Pagina
+    description: Testi delle pagine fisse del sito.
+    folder: src/content/pagine
+    path: '{{slug}}/index'
+    media_folder: ''
+    public_folder: ''
+    create: false
+    delete: false
+    identifier_field: titolo
+    preview_path: '{{slug}}'
+    fields:
+      - { name: titolo, label: Titolo, widget: string }
+      - { name: sottotitolo, label: Sottotitolo, widget: string, required: false }
+      - { name: descrizione, label: 'Descrizione per Google', widget: text, required: false }
+      - { name: immagine, label: Immagine, widget: image, required: false, choose_url: false }
+      - { name: body, label: Testo, widget: markdown }
+
+  # ───────────────────────── IMPOSTAZIONI ─────────────────────────
+  - name: impostazioni
+    label: Home e contatti
+    files:
+      - name: home
+        label: Home page
+        file: src/content/home/home.json
+        media_folder: /src/content/home
+        public_folder: ''
+        fields:
+          - { name: titolo, label: Titolo principale, widget: string }
+          - { name: sottotitolo, label: Sottotitolo, widget: string, required: false }
+          - { name: foto, label: Foto, widget: image, required: false, choose_url: false }
+          - { name: intro, label: Frase di presentazione, widget: text, required: false }
+          - name: servizi
+            label: Riquadri servizi
+            label_singular: Riquadro
+            widget: list
+            fields:
+              - { name: titolo, label: Titolo, widget: string }
+              - { name: testo, label: Testo, widget: text }
+              - { name: link, label: 'Link (es. /counseling)', widget: string, required: false }
+      - name: sito
+        label: Contatti e social
+        file: src/data/sito.json
+        fields:
+          - { name: nome, label: Nome, widget: string }
+          - { name: qualifica, label: Qualifica, widget: string }
+          - { name: descrizione, label: 'Descrizione per Google', widget: text }
+          - { name: citta, label: Città, widget: string }
+          - { name: email, label: Email, widget: string }
+          - { name: telefono, label: Telefono, widget: string }
+          - { name: whatsapp, label: WhatsApp, widget: string, required: false }
+          - { name: orari, label: Disponibilità, widget: string }
+          - { name: primoColloquio, label: 'Frase primo colloquio', widget: string }
+          - name: social
+            label: Social
+            widget: object
+            fields:
+              - { name: facebook, label: Facebook, widget: string, required: false }
+              - { name: instagram, label: Instagram, widget: string, required: false }
+              - { name: linkedin, label: LinkedIn, widget: string, required: false }

@@ -1,0 +1,219 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import EventoCard from '../components/EventoCard.astro';
+import { getEventi } from '../lib/eventi';
+import sito from '../data/sito.json';
+
+const home = (await getEntry('home', 'home'))!.data;
+const { prossimi } = await getEventi();
+const riflessioni = (await getCollection('riflessioni'))
+  .filter((r) => !r.data.bozza)
+  .sort((a, b) => b.data.data.getTime() - a.data.data.getTime())
+  .slice(0, 3);
+const testimonianze = (await getCollection('testimonianze'))
+  .sort((a, b) => a.data.ordine - b.data.ordine)
+  .slice(0, 2);
+const testiTestimonianze = await Promise.all(testimonianze.map((t) => render(t)));
+---
+
+<Base>
+  <section class="hero contenitore">
+    <div class="testo">
+      <p class="occhiello">{sito.qualifica}</p>
+      <h1>{home.titolo}</h1>
+      {home.sottotitolo && <p class="sottotitolo">{home.sottotitolo}</p>}
+      <div class="azioni">
+        <a class="bottone" href="/contatti">Prenota un primo colloquio</a>
+        <a class="bottone secondario" href="/eventi">Prossimi eventi</a>
+      </div>
+      <p class="nota">{sito.primoColloquio}</p>
+    </div>
+    {
+      home.foto && (
+        <Image
+          src={home.foto}
+          alt={sito.nome}
+          widths={[480, 800, 1100]}
+          sizes="(max-width: 50rem) 100vw, 40vw"
+          class="foto"
+          loading="eager"
+        />
+      )
+    }
+  </section>
+
+  {
+    home.intro && (
+      <section class="sezione intro">
+        <p class="stretto">{home.intro}</p>
+      </section>
+    )
+  }
+
+  {
+    home.servizi.length > 0 && (
+      <section class="sezione contenitore">
+        <div class="griglia">
+          {home.servizi.map((s) => (
+            <a class="scheda servizio" href={s.link}>
+              <h3>{s.titolo}</h3>
+              <p>{s.testo}</p>
+              <span>Scopri di più →</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    prossimi.length > 0 && (
+      <section class="sezione contenitore">
+        <p class="occhiello">In programma</p>
+        <h2>Prossimi eventi</h2>
+        <div class="griglia">
+          {prossimi.slice(0, 3).map((e) => (
+            <EventoCard evento={e} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    testimonianze.length > 0 && (
+      <section class="sezione fascia">
+        <div class="contenitore">
+          <p class="occhiello">Dicono di me</p>
+          <div class="griglia">
+            {testimonianze.map((t, i) => {
+              const { Content } = testiTestimonianze[i];
+              return (
+                <blockquote>
+                  <Content />
+                  <footer>
+                    — {t.data.nome}
+                    {t.data.ruolo && `, ${t.data.ruolo}`}
+                  </footer>
+                </blockquote>
+              );
+            })}
+          </div>
+          <p>
+            <a href="/dicono-di-me">Leggi tutte le testimonianze →</a>
+          </p>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    riflessioni.length > 0 && (
+      <section class="sezione contenitore">
+        <p class="occhiello">Riflessioni</p>
+        <h2>Dal blog</h2>
+        <ul class="elenco">
+          {riflessioni.map((r) => (
+            <li>
+              <a href={`/riflessioni/${r.id}`}>{r.data.titolo}</a>
+              {r.data.estratto && <p>{r.data.estratto}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+</Base>
+
+<style>
+  .hero {
+    display: grid;
+    gap: clamp(2rem, 5vw, 4rem);
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    padding-block: clamp(2.5rem, 7vw, 5rem);
+  }
+  .sottotitolo {
+    font-size: 1.2rem;
+    color: var(--grigio);
+    margin: 0 0 2rem;
+  }
+  .azioni {
+    display: flex;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+  }
+  .nota {
+    font-size: 0.9rem;
+    color: var(--grigio);
+    margin-top: 1rem;
+  }
+  .foto {
+    border-radius: 200px 200px var(--raggio) var(--raggio);
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: top;
+    width: 100%;
+  }
+  .intro {
+    background: var(--carta-2);
+    font-family: var(--serif);
+    font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+    line-height: 1.5;
+    text-align: center;
+  }
+  .servizio {
+    padding: 1.75rem;
+    text-decoration: none;
+    color: inherit;
+  }
+  .servizio p {
+    color: var(--grigio);
+  }
+  .servizio span {
+    color: var(--accento);
+    font-weight: 550;
+  }
+  .fascia {
+    background: var(--accento-chiaro);
+  }
+  blockquote {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 1.2rem;
+  }
+  blockquote footer {
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    color: var(--grigio);
+    margin-top: 0.5rem;
+  }
+  .elenco {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .elenco li {
+    padding-block: 1.1rem;
+    border-bottom: 1px solid var(--linea);
+  }
+  .elenco a {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    text-decoration: none;
+  }
+  .elenco p {
+    margin: 0.2rem 0 0;
+    color: var(--grigio);
+  }
+  @media (max-width: 50rem) {
+    .hero {
+      grid-template-columns: 1fr;
+    }
+    .foto {
+      max-width: 24rem;
+    }
+  }
+</style>

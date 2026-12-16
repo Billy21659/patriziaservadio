@@ -1,0 +1,46 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const voci = (await getCollection('testimonianze')).sort((a, b) => a.data.ordine - b.data.ordine);
+const testi = await Promise.all(voci.map((v) => render(v)));
+---
+
+<Base titolo="Dicono di me">
+  <section class="sezione stretto">
+    <p class="occhiello">Testimonianze</p>
+    <h1>Dicono di me</h1>
+    {
+      voci.map((v, i) => {
+        const { Content } = testi[i];
+        return (
+          <blockquote>
+            <div class="prosa">
+              <Content />
+            </div>
+            <footer>
+              — <strong>{v.data.nome}</strong>
+              {v.data.ruolo && `, ${v.data.ruolo}`}
+            </footer>
+          </blockquote>
+        );
+      })
+    }
+  </section>
+</Base>
+
+<style>
+  blockquote {
+    margin: 0;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--linea);
+    font-family: var(--serif);
+    font-size: 1.15rem;
+  }
+  footer {
+    margin-top: 0.8rem;
+    font-family: var(--sans);
+    font-size: 0.95rem;
+    color: var(--grigio);
+  }
+</style>

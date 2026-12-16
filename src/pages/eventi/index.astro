@@ -1,0 +1,51 @@
+---
+import Base from '../../layouts/Base.astro';
+import EventoCard from '../../components/EventoCard.astro';
+import { getEventi } from '../../lib/eventi';
+
+const { prossimi, passati } = await getEventi();
+---
+
+<Base titolo="Eventi" descrizione="Corsi, serate e incontri di counseling e mindfulness con Patrizia Servadio.">
+  <section class="sezione contenitore">
+    <p class="occhiello">Eventi</p>
+    <h1>Prossimi eventi</h1>
+    {
+      prossimi.length > 0 ? (
+        <div class="griglia">
+          {prossimi.map((e) => (
+            <EventoCard evento={e} />
+          ))}
+        </div>
+      ) : (
+        <p class="vuoto">
+          Al momento non ci sono eventi in programma. <a href="/contatti">Scrivimi</a> per essere
+          avvisat* sui prossimi.
+        </p>
+      )
+    }
+  </section>
+
+  {
+    passati.length > 0 && (
+      <section class="sezione contenitore archivio">
+        <h2>Eventi passati</h2>
+        <div class="griglia">
+          {passati.map((e) => (
+            <EventoCard evento={e} passato />
+          ))}
+        </div>
+      </section>
+    )
+  }
+</Base>
+
+<style>
+  .vuoto {
+    font-size: 1.15rem;
+    color: var(--grigio);
+  }
+  .archivio {
+    border-top: 1px solid var(--linea);
+  }
+</style>

@@ -1,0 +1,72 @@
+---
+import { Image } from 'astro:assets';
+import { periodoEvento, type Evento } from '../lib/eventi';
+
+interface Props {
+  evento: Evento;
+  passato?: boolean;
+}
+const { evento, passato = false } = Astro.props;
+const e = evento.data;
+---
+
+<article class:list={['scheda', 'evento', { passato }]}>
+  <a href={`/eventi/${evento.id}`} class="link">
+    {
+      e.copertina && (
+        <Image src={e.copertina} alt="" widths={[400, 800]} sizes="(max-width: 40rem) 100vw, 26rem" />
+      )
+    }
+    <div class="corpo">
+      <p class="quando">{periodoEvento(evento)}</p>
+      <h3>{e.titolo}</h3>
+      {e.sottotitolo && <p class="sotto">{e.sottotitolo}</p>}
+      <p class="meta">
+        {e.online ? 'Online' : e.luogo}
+        {e.orario && <> · {e.orario}</>}
+      </p>
+    </div>
+  </a>
+</article>
+
+<style>
+  .link {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+    height: 100%;
+  }
+  img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    width: 100%;
+  }
+  .corpo {
+    padding: 1.25rem 1.4rem 1.5rem;
+  }
+  .quando {
+    margin: 0 0 0.4rem;
+    color: var(--accento);
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  h3 {
+    margin-bottom: 0.3rem;
+  }
+  .sotto,
+  .meta {
+    margin: 0;
+    color: var(--grigio);
+    font-size: 0.95rem;
+  }
+  .evento {
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .evento:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px -15px rgb(0 0 0 / 0.25);
+  }
+  .passato img {
+    filter: saturate(0.6);
+  }
+</style>

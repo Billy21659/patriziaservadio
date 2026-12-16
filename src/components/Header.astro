@@ -1,0 +1,135 @@
+---
+import sito from '../data/sito.json';
+
+const voci = [
+  { label: 'Chi sono', href: '/chi-sono' },
+  { label: 'Counseling', href: '/counseling' },
+  { label: 'Consulenze aziendali', href: '/consulenze-aziendali' },
+  { label: 'Mindfulness', href: '/mindfulness' },
+  { label: 'Eventi', href: '/eventi' },
+  { label: 'Dicono di me', href: '/dicono-di-me' },
+  { label: 'Riflessioni', href: '/riflessioni' },
+  { label: 'Contatti', href: '/contatti' },
+];
+const corrente = Astro.url.pathname.replace(/\/$/, '');
+---
+
+<header class="testata">
+  <div class="contenitore riga">
+    <a href="/" class="marchio">
+      <span class="nome">{sito.nome}</span>
+      <span class="qualifica">Counselor</span>
+    </a>
+    <details class="menu-mobile">
+      <summary aria-label="Apri il menu">Menu</summary>
+      <nav aria-label="Menu principale">
+        <ul>
+          {
+            voci.map((v) => (
+              <li>
+                <a href={v.href} aria-current={corrente.startsWith(v.href) ? 'page' : undefined}>
+                  {v.label}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<style>
+  .testata {
+    border-bottom: 1px solid var(--linea);
+    background: color-mix(in srgb, var(--carta) 92%, transparent);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .riga {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 4.5rem;
+  }
+  .marchio {
+    text-decoration: none;
+    color: var(--inchiostro);
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+  .nome {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+  }
+  .qualifica {
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--grigio);
+  }
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 1.3rem;
+  }
+  nav a {
+    color: var(--inchiostro);
+    text-decoration: none;
+    font-size: 0.93rem;
+    padding-block: 0.3rem;
+    border-bottom: 1.5px solid transparent;
+  }
+  nav a:hover,
+  nav a[aria-current='page'] {
+    border-color: var(--accento);
+  }
+  summary {
+    display: none;
+  }
+  @media (max-width: 64rem) {
+    summary {
+      display: block;
+      cursor: pointer;
+      list-style: none;
+      font-weight: 550;
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--linea);
+      border-radius: 999px;
+    }
+    summary::-webkit-details-marker {
+      display: none;
+    }
+    nav {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 4.5rem;
+      background: var(--carta);
+      border-bottom: 1px solid var(--linea);
+      padding: 1rem 1.25rem 1.5rem;
+    }
+    ul {
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    nav a {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+
+<script>
+  // Su desktop il <details> deve restare sempre aperto
+  const d = document.querySelector<HTMLDetailsElement>('.menu-mobile');
+  const mq = matchMedia('(min-width: 64.01rem)');
+  const sync = () => d && mq.matches && (d.open = true);
+  sync();
+  mq.addEventListener('change', sync);
+</script>

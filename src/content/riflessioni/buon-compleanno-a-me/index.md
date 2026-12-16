@@ -1,0 +1,27 @@
+---
+titolo: "BUON COMPLEANNO A ME 🎂🥂"
+data: "2023-08-02"
+estratto: "Evviva !! Tanti auguri a me • grazie alla mia famiglia presente ed affettuosa • grata per il mio entusiasmo e la mia passione inesauribile • grata per questo ultimo anno decisamente impegnativo ma con aspetti positivi ch"
+---
+
+![](compleanno-patrizia-servadio-2.jpg)
+
+Evviva !! Tanti auguri a me
+
+• **grazie** alla mia famiglia presente ed affettuosa
+
+• grata per il mio entusiasmo e la mia passione inesauribile
+
+• grata per questo ultimo anno decisamente impegnativo ma con aspetti positivi che custodisco
+
+• grata per tutte le persone che amorevolmente mi sono vicine (o lontane) con cui condivido momenti preziosi
+
+• grata per la costante capacità di mettermi in gioco e scegliere sempre di essere curiosa e felice
+
+• grata per le opportunità che cerco, che incontro e che decido di vivere
+
+•grata per essere qui a festeggiare con voi un prossimo anno che sarà celebrato ogni giorno
+
+• **grata … perché tanto NON LI DIMOSTRO** ![🤣](https://static.xx.fbcdn.net/images/emoji.php/v9/t52/1/16/1f923.png)![🤣](https://static.xx.fbcdn.net/images/emoji.php/v9/t52/1/16/1f923.png)![🤣](https://static.xx.fbcdn.net/images/emoji.php/v9/t52/1/16/1f923.png)![🤣](https://static.xx.fbcdn.net/images/emoji.php/v9/t52/1/16/1f923.png)![🤣](https://static.xx.fbcdn.net/images/emoji.php/v9/t52/1/16/1f923.png)
+
+[#patservadio\_counselor](https://www.facebook.com/hashtag/patservadio_counselor?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#consapevolezza](https://www.facebook.com/hashtag/consapevolezza?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#hbday](https://www.facebook.com/hashtag/hbday?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#2agosto](https://www.facebook.com/hashtag/2agosto?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#compleanno](https://www.facebook.com/hashtag/compleanno?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#gratitudine](https://www.facebook.com/hashtag/gratitudine?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#vivalavita](https://www.facebook.com/hashtag/vivalavita?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#avantitutta](https://www.facebook.com/hashtag/avantitutta?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#summervibes](https://www.facebook.com/hashtag/summervibes?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#istagood](https://www.facebook.com/hashtag/istagood?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#questasonoio](https://www.facebook.com/hashtag/questasonoio?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#sceglidiesserefelice](https://www.facebook.com/hashtag/sceglidiesserefelice?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#counselling](https://www.facebook.com/hashtag/counselling?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)[#vacanze](https://www.facebook.com/hashtag/vacanze?__eep__=6&__cft__[0]=AZVeuSP64z5wz38F8KIiqKlBelTLsjQijJDusR3MdQHbVKVKzNuLEA0nNd76Sx9xCSPoxGI16l91QiVWGy2aMus9o5J2-B9kkZj4RFU3xR44rw2VpcB_Szr0za0KFRkCU8DrX5CmkqQVjfsDdexZrL7qE2VC2dYm5_5578MhgQwg9NhjG7trqvDMDCt7CU2PcM4&__tn__=*NK-R)

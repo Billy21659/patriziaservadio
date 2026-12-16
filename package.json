@@ -1,0 +1,22 @@
+{
+  "name": "patriziaservadio",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "import-wp": "node scripts/import-wp.mjs",
+    "ripara-immagini": "node scripts/ripara-immagini.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.7",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "turndown": "^7.2.5"
+  }
+}
