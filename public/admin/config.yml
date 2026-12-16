@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: ALGORIA/Progetti        # <-- da sostituire con owner/nome del repo
+  repo: Algoria21/Progetti        # <-- da sostituire con owner/nome del repo
   branch: main
   # URL del worker "sveltia-cms-auth" su Cloudflare (vedi README)
   base_url: https://sveltia-cms-auth.ACCOUNT.workers.dev
