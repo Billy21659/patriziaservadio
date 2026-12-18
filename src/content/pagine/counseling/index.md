@@ -15,34 +15,25 @@ Il counseling può essere supporto valido in vari ambiti, quali privato, sociale
 
 **_“Counseling è utile quando.._**
 
-    - dobbiamo prendere una decisione difficile che riguarda la nostra vita personale o professionale;
+Dobbiamo prendere una decisione difficile che riguarda la nostra vita personale o professionale;
 
+Dobbiamo raggiungere un obiettivo che ci siamo posti, ma incontriamo delle difficoltà;
 
-    - dobbiamo raggiungere un obiettivo che ci siamo posti, ma incontriamo delle difficoltà;
+Ci troviamo di fronte ad una scelta lavorativa;
 
+Vogliamo riorganizzare le nostre relazioni familiari, magari in seguito ad una separazione o ad un divorzio;
 
-    - ci troviamo di fronte ad una scelta lavorativa;
+I figli diventano grandi e lasciano la loro famiglia d’origine;
 
+Quei figli siamo noi e non sappiamo più come rapportarci alla nostra famiglia d’origine;
 
-    - vogliamo riorganizzare le nostre relazioni familiari, magari in seguito ad una separazione o ad un divorzio;
+Si costruisce o si ri-costruisce un nuovo nucleo familiare;
 
+Incontriamo dei problemi nella vita di coppia;
 
-    - i figli diventano grandi e lasciano la loro famiglia d’origine;
+Incontriamo difficoltà nella carriera scolastica (ad esempio siamo bloccati nella scelta dell’università o nel sostenere un esame);
 
-
-    - quei figli siamo noi e non sappiamo più come rapportarci alla nostra famiglia d’origine;
-
-
-    - si costruisce o si ri-costruisce un nuovo nucleo familiare;
-
-
-    - incontriamo dei problemi nella vita di coppia;
-
-
-    - incontriamo difficoltà nella carriera scolastica (ad esempio siamo bloccati nella scelta dell’università o nel sostenere un esame);
-
-
-    - ci troviamo in delle situazioni dove, da soli, sentiamo di non farcela.” [www.assocounseling.it](http://www.assocounsleing.it/)
+Ci troviamo in delle situazioni dove, da soli, sentiamo di non farcela.” [www.assocounseling.it](http://www.assocounsleing.it/)
 
 
 
