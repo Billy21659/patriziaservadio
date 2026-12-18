@@ -1,6 +1,6 @@
 ---
 titolo: Chi sono
-sottotitolo: Trent'anni di comunicazione, una vita di curiosità, oggi la relazione d'aiuto
+sottotitolo: ''
 descrizione: |-
   Nasco a Milano nel 1964, fin da piccola sono stata una bimba piena di curiosità ed interessi, e crescendo negli anni ho fatto corsi in varie discipline (pittura su porcellana, gestione e uso della voce, oreficeria, teatro, fotografia, restauro ligneo, gestione degli stati d'animo, leadership al femminile).
 
