@@ -62,7 +62,7 @@ Il Counseling è una relazione d’aiuto tra una persona in difficoltà per moti
 Il counselor facilita l’espressione di pensieri, emozioni, sensazioni e vissuti, innescando un processo verso una maggiore chiarezza e coscienza di se, verso una nuova evoluzione.
 
 
-![](https://i0.wp.com/www.patriziaservadio.it/wp-content/uploads/2022/06/logosoci.jpg?resize=256%2C171&ssl=1)
+
  
 **Counselor AssoCounseling, livello Professional Counselor,**
 **iscr. n. A2968-2022**
