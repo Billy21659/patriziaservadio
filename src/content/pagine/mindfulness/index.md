@@ -2,7 +2,7 @@
 titolo: Mindfulness
 sottotitolo: ''
 descrizione: ''
-immagine: ''
+immagine: "mindfulness.jpg"
 ---
 
 ![](mindfulness.png)

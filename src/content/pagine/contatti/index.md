@@ -2,7 +2,7 @@
 titolo: Contatti
 sottotitolo: ''
 descrizione: ''
-immagine: ''
+immagine: "contatti.jpg"
 ---
 
 **Garantisco risposta entro poche ore … magari anche subito !!**

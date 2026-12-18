@@ -1,6 +1,6 @@
 ---
 titolo: "Consulenze aziendali"
-immagine: "ffice.png"
+immagine: "consulenze-aziendali.jpg"
 ---
 
 Il rapporto costi-benefici estremamente interessante è il valore aggiunto, dove la creatività è sempre messa al servizio delle esigenze del cliente.

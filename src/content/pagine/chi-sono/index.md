@@ -2,7 +2,7 @@
 titolo: Chi sono
 sottotitolo: Trent'anni di comunicazione, una vita di curiosità, oggi la relazione d'aiuto
 descrizione: ''
-immagine: ''
+immagine: "chi-sono.jpg"
 ordineMenu: 1
 ---
 

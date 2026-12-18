@@ -2,7 +2,7 @@
 titolo: Counseling
 sottotitolo: ''
 descrizione: ''
-immagine: ''
+immagine: "counseling.jpg"
 ordineMenu: 2
 ---
 
