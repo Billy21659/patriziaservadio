@@ -33,11 +33,8 @@ Incontriamo dei problemi nella vita di coppia;
 
 Incontriamo difficoltà nella carriera scolastica (ad esempio siamo bloccati nella scelta dell’università o nel sostenere un esame);
 
-Ci troviamo in delle situazioni dove, da soli, sentiamo di non farcela.” [www.assocounseling.it](http://www.assocounsleing.it/)
+Ci troviamo in delle situazioni dove, da soli, sentiamo di non farcela.” 
 
-
-
- 
 - [www.assocounseling.it](http://www.assocounsleing.it/)
 
 **_Filosofia del Counseling :_**
