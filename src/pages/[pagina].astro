@@ -75,10 +75,10 @@ const tel = (n: string) => n.replace(/\s/g, '');
     grid-column: 2;
     grid-row: 1;
     width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    object-position: top;
-    border-radius: 200px 200px var(--raggio) var(--raggio);
+    height: auto;
+    background: #fff;
+    border-radius: var(--raggio);
+    box-shadow: 0 18px 40px -24px rgb(42 36 32 / 0.35);
     position: sticky;
     top: 6rem;
   }
@@ -89,7 +89,7 @@ const tel = (n: string) => n.replace(/\s/g, '');
     .immagine {
       grid-column: 1;
       position: static;
-      max-width: 18rem;
+      max-width: 22rem;
     }
     .con-foto .testo {
       grid-row: 2;
