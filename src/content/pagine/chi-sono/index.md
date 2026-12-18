@@ -1,6 +1,6 @@
 ---
 titolo: Chi sono
-sottotitolo: ''
+sottotitolo: Trent'anni di comunicazione, una vita di curiosità, oggi la relazione d'aiuto
 descrizione: ''
 immagine: ''
 ordineMenu: 1
