@@ -1,5 +1,8 @@
 ---
-titolo: "MINDFULNESS"
+titolo: Mindfulness
+sottotitolo: ''
+descrizione: ''
+immagine: ''
 ---
 
 ![](mindfulness.png)
