@@ -1,6 +1,6 @@
 ---
 titolo: Chi sono
-sottotitolo: Trent'anni di comunicazione, una vita di curiosità, oggi la relazione d'aiuto
+sottotitolo: ''
 descrizione: ''
 immagine: ''
 ordineMenu: 1
@@ -28,4 +28,4 @@ Mi appassiono ed entusiasmo ancora come una bambina (parte che di me difendo e v
 
 Ho sempre considerato il lavoro in gruppo importante, intervengo in prima persona supportata, se necessario, da una rete di contatti e professionalità di colleghi molto affidabili - coprendo aree di intervento decisamente diversificate e complementari. 
 
-Oltre al lavoro in studio e nelle organizzazioni, opero come Operatore LPP (Liberation Prison Project). Questa qualifica mi permette di portare il counseling nei contesti di restrizione della libertà (carceri e percorsi di esecuzione penale esterna), facilitando la ricostruzione dei ponti tra la persona, la sua storia e il suo nuovo progetto di vita. Credo che la dignità umana e la capacità di autodeterminazione non debbano mai fermarsi davanti a un muro.Testo della pagina "Chi sono" da importare da WordPress (`npm run import-wp`) o da scrivere dal pannello.
+Oltre al lavoro in studio e nelle organizzazioni, opero come Operatore LPP (Liberation Prison Project). Questa qualifica mi permette di portare il counseling nei contesti di restrizione della libertà (carceri e percorsi di esecuzione penale esterna), facilitando la ricostruzione dei ponti tra la persona, la sua storia e il suo nuovo progetto di vita. Credo che la dignità umana e la capacità di autodeterminazione non debbano mai fermarsi davanti a un muro.
