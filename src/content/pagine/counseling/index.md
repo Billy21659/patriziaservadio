@@ -35,8 +35,6 @@ Il counseling può essere supporto valido in vari ambiti, quali privato, sociale
 
 \*Ci troviamo in delle situazioni dove, da soli, sentiamo di non farcela.” 
 
-- [www.assocounseling.it](http://www.assocounsleing.it/)
-
 **_Filosofia del Counseling :_**
 
 Il Counseling è una relazione d’aiuto tra una persona in difficoltà per motivi affettivi, lavorativi o personali e un counselor che, attraverso le proprie competenze professionali di ascolto, comprensione empatica ed accettazione incondizionata, promuove la crescita della persona e **la ri-attivazione delle sue risorse persona**li per la risoluzione dello stato di crisi.
@@ -46,4 +44,6 @@ Il counselor facilita l’espressione di pensieri, emozioni, sensazioni e vissut
 ![](https://i0.wp.com/www.patriziaservadio.it/wp-content/uploads/2022/06/logosoci.jpg?resize=256%2C171&ssl=1)
 
 **Counselor AssoCounseling, livello Professional Counselor,**
-**iscr. n. A2968-2022**
+**iscr. n. A2968-2022 -**
+
+- [www.assocounseling.it](http://www.assocounsleing.it/)
